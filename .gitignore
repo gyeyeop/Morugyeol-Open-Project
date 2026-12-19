@@ -4,8 +4,12 @@
 !.env.example
 *.pem
 *.key
+*.p12
+*.pfx
+*.kdbx
 id_rsa*
 id_ed25519*
+credentials*.json
 
 # --- python ---
 __pycache__/
@@ -25,11 +29,16 @@ node_modules/
 pnpm-lock.yaml
 yarn-error.log
 
-# --- logs / runtime ---
+# --- logs / runtime / backups ---
 *.log
 logs/
 tmp/
 temp/
+.tmp/
+*.tmp
+*.bak
+*.bak*
+*.old
 .cache/
 
 # --- os / editor ---
