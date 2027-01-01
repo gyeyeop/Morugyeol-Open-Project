@@ -1,0 +1,9 @@
+# 코드래빗 자동 검수 끔 (2027-01-02 KST)
+# 무료 크레딧이 소진돼 자동 검수가 실패·건너뜀만 남기고 있어요.
+# 크레딧 초기화는 2027-01-30 12:02 KST 예정이에요. 그 뒤 자동 검수를 되살리려면
+# 아래 enabled 를 true 로 바꾸거나 이 파일을 지우면 돼요.
+# 수동 검수는 이 설정과 상관없이 댓글로 부를 수 있어요.
+reviews:
+  auto_review:
+    enabled: false
+    auto_incremental_review: false
